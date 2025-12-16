@@ -1,0 +1,197 @@
+/* ==================== */
+/*  RESPONSIVIDADE GERAL */
+/* ==================== */
+
+@media (max-width: 1024px) {
+
+    .zero1,
+    .zero2 {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .zero1 h1 {
+        text-align: center;
+        font-size: 50px;
+        /* border: 3px solid black; */
+        display: block;
+        margin-left: 50%;
+        width: 100%;
+    }
+
+    .zero1 .imagem {
+        display: none;
+    }
+
+    .primeiraparte,
+    .segundaparte {
+        width: 90%;
+        margin: auto;
+    }
+
+    .imagem,
+    .imagem2 {
+        width: 100%;
+        margin: auto;
+        margin-top: 30px;
+        justify-content: center;
+    }
+
+    .imagem img,
+    .imagem2 img {
+        width: 90%;
+    }
+
+    .Desenv1 h1,
+    .segundaparte h2 {
+        text-align: center;
+    }
+
+    .button1 {
+        width: 90%;
+        font-size: 22px;
+    }
+
+    /* Cards */
+    .divisor {
+        flex-direction: column;
+    }
+
+    .conteudo {
+        width: 100%;
+    }
+
+    .um,
+    .dois,
+    .tres,
+    .quatro,
+    .cinco {
+        width: 90%;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* Bloco "Resultados Que Você Vai Encontrar" */
+    .resultadosfoto {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .resultado,
+    .resultado2 {
+        width: 90%;
+    }
+
+    .resultado2 .p1 {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Bloco final */
+    .final {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .classfinal,
+    .classfinal2 {
+        width: 90%;
+        margin: auto;
+    }
+
+    .classfinal img {
+        margin-left: 0;
+        width: 90%;
+    }
+
+    .botaofinal {
+        width: 90%;
+    }
+}
+
+
+/* ==================== */
+/*  TELEFONES PEQUENOS   */
+/* ==================== */
+
+@media (max-width: 600px) {
+
+    .banner-video {
+        height: 250px;
+    }
+
+    .texto-sobreposto h1 {
+        font-size: 28px;
+    }
+
+    .menubar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .Desenv1 h1 {
+        font-size: 28px;
+    }
+
+    .P1 {
+        font-size: 20px;
+    }
+
+    .button1 {
+        font-size: 20px;
+        padding: 12px;
+    }
+
+    .segundaparte h2 {
+        font-size: 28px;
+    }
+
+    .segundaparte .p2 {
+        font-size: 16px;
+    }
+
+    .cards h3 {
+        font-size: 30px;
+    }
+
+    .resultadoIndice h2 {
+        font-size: 26px;
+    }
+
+    .final h2 {
+        font-size: 26px;
+    }
+
+    .zero1 h1 {
+        text-align: center;
+        font-size: 50px;
+        width: 200%;
+    }
+}
+
+@media (max-width: 600px) {
+    .zero1 h1 {
+        /* border: 3px solid black; */
+        width: 250px;
+        margin-left: 40%;
+    }
+
+    .zero2 .Desenv2,
+    .p2 {
+        margin-right: 15%;
+        /* border: 3px solid black; */
+    }
+
+    .zero2 .imagem2 {
+        /* border: solid 3px black; */
+        width: 340px;
+        margin-right: 350px;
+    }
+}
